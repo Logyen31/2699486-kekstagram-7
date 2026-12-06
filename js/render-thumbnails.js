@@ -4,11 +4,6 @@ const picturesContainer = document.querySelector('.pictures');
 const pictureTemplate = document.querySelector('#picture').content;
 
 export function renderThumbnails(photos) {
-  // На всякий случай проверим, что контейнер найден
-  if (!picturesContainer) {
-    console.error('Ошибка: Не найден блок .pictures в HTML!');
-    return;
-  }
 
   const fragment = document.createDocumentFragment();
 
